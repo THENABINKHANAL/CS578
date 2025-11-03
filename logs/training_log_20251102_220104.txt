@@ -1,0 +1,322 @@
+Training started at 2025-11-02 22:01:04
+Device: cuda
+Epochs: 1000
+Batch size: 64
+Initial LR: 0.0001
+Num classes: 10
+Label dropout prob: 0.2
+==================================================
+
+Epoch 1/1000 - Loss: 0.0573 - LR: 0.000100
+>>> New best model saved at epoch 1 with loss 0.0573
+Epoch 2/1000 - Loss: 0.0262 - LR: 0.000100
+>>> New best model saved at epoch 2 with loss 0.0262
+Epoch 3/1000 - Loss: 0.0223 - LR: 0.000100
+>>> New best model saved at epoch 3 with loss 0.0223
+Epoch 4/1000 - Loss: 0.0212 - LR: 0.000100
+>>> New best model saved at epoch 4 with loss 0.0212
+Epoch 5/1000 - Loss: 0.0200 - LR: 0.000100
+>>> New best model saved at epoch 5 with loss 0.0200
+Epoch 6/1000 - Loss: 0.0196 - LR: 0.000100
+>>> New best model saved at epoch 6 with loss 0.0196
+Epoch 7/1000 - Loss: 0.0191 - LR: 0.000100
+>>> New best model saved at epoch 7 with loss 0.0191
+Epoch 8/1000 - Loss: 0.0190 - LR: 0.000100
+>>> New best model saved at epoch 8 with loss 0.0190
+Epoch 9/1000 - Loss: 0.0184 - LR: 0.000100
+>>> New best model saved at epoch 9 with loss 0.0184
+Epoch 10/1000 - Loss: 0.0182 - LR: 0.000100
+>>> New best model saved at epoch 10 with loss 0.0182
+Epoch 11/1000 - Loss: 0.0181 - LR: 0.000100
+>>> New best model saved at epoch 11 with loss 0.0181
+Epoch 12/1000 - Loss: 0.0176 - LR: 0.000100
+>>> New best model saved at epoch 12 with loss 0.0176
+Epoch 13/1000 - Loss: 0.0180 - LR: 0.000100
+Epoch 14/1000 - Loss: 0.0176 - LR: 0.000100
+>>> New best model saved at epoch 14 with loss 0.0176
+Epoch 15/1000 - Loss: 0.0177 - LR: 0.000100
+Epoch 16/1000 - Loss: 0.0174 - LR: 0.000100
+>>> New best model saved at epoch 16 with loss 0.0174
+Epoch 17/1000 - Loss: 0.0173 - LR: 0.000100
+>>> New best model saved at epoch 17 with loss 0.0173
+Epoch 18/1000 - Loss: 0.0174 - LR: 0.000100
+Epoch 19/1000 - Loss: 0.0169 - LR: 0.000100
+>>> New best model saved at epoch 19 with loss 0.0169
+Epoch 20/1000 - Loss: 0.0174 - LR: 0.000100
+Epoch 21/1000 - Loss: 0.0171 - LR: 0.000100
+Epoch 22/1000 - Loss: 0.0171 - LR: 0.000100
+Epoch 23/1000 - Loss: 0.0172 - LR: 0.000100
+Epoch 24/1000 - Loss: 0.0170 - LR: 0.000100
+Epoch 25/1000 - Loss: 0.0169 - LR: 0.000100
+Epoch 26/1000 - Loss: 0.0167 - LR: 0.000100
+>>> New best model saved at epoch 26 with loss 0.0167
+Epoch 27/1000 - Loss: 0.0167 - LR: 0.000100
+Epoch 28/1000 - Loss: 0.0170 - LR: 0.000100
+Epoch 29/1000 - Loss: 0.0168 - LR: 0.000100
+Epoch 30/1000 - Loss: 0.0168 - LR: 0.000100
+Epoch 31/1000 - Loss: 0.0166 - LR: 0.000100
+>>> New best model saved at epoch 31 with loss 0.0166
+Epoch 32/1000 - Loss: 0.0169 - LR: 0.000100
+Epoch 33/1000 - Loss: 0.0165 - LR: 0.000100
+>>> New best model saved at epoch 33 with loss 0.0165
+Epoch 34/1000 - Loss: 0.0162 - LR: 0.000100
+>>> New best model saved at epoch 34 with loss 0.0162
+Epoch 35/1000 - Loss: 0.0165 - LR: 0.000100
+Epoch 36/1000 - Loss: 0.0162 - LR: 0.000100
+Epoch 37/1000 - Loss: 0.0165 - LR: 0.000100
+Epoch 38/1000 - Loss: 0.0164 - LR: 0.000100
+Epoch 39/1000 - Loss: 0.0167 - LR: 0.000100
+Epoch 40/1000 - Loss: 0.0168 - LR: 0.000100
+Epoch 41/1000 - Loss: 0.0160 - LR: 0.000100
+>>> New best model saved at epoch 41 with loss 0.0160
+Epoch 42/1000 - Loss: 0.0164 - LR: 0.000100
+Epoch 43/1000 - Loss: 0.0167 - LR: 0.000100
+Epoch 44/1000 - Loss: 0.0159 - LR: 0.000100
+>>> New best model saved at epoch 44 with loss 0.0159
+Epoch 45/1000 - Loss: 0.0162 - LR: 0.000100
+Epoch 46/1000 - Loss: 0.0165 - LR: 0.000100
+Epoch 47/1000 - Loss: 0.0160 - LR: 0.000099
+Epoch 48/1000 - Loss: 0.0161 - LR: 0.000099
+Epoch 49/1000 - Loss: 0.0163 - LR: 0.000099
+Epoch 50/1000 - Loss: 0.0164 - LR: 0.000099
+Epoch 51/1000 - Loss: 0.0164 - LR: 0.000099
+Epoch 52/1000 - Loss: 0.0164 - LR: 0.000099
+Epoch 53/1000 - Loss: 0.0161 - LR: 0.000099
+Epoch 54/1000 - Loss: 0.0164 - LR: 0.000099
+Epoch 55/1000 - Loss: 0.0163 - LR: 0.000099
+Epoch 56/1000 - Loss: 0.0163 - LR: 0.000099
+Epoch 57/1000 - Loss: 0.0159 - LR: 0.000099
+Epoch 58/1000 - Loss: 0.0163 - LR: 0.000099
+Epoch 59/1000 - Loss: 0.0163 - LR: 0.000099
+Epoch 60/1000 - Loss: 0.0161 - LR: 0.000099
+Epoch 61/1000 - Loss: 0.0161 - LR: 0.000099
+Epoch 62/1000 - Loss: 0.0160 - LR: 0.000099
+Epoch 63/1000 - Loss: 0.0160 - LR: 0.000099
+Epoch 64/1000 - Loss: 0.0161 - LR: 0.000099
+Epoch 65/1000 - Loss: 0.0162 - LR: 0.000099
+Epoch 66/1000 - Loss: 0.0162 - LR: 0.000099
+Epoch 67/1000 - Loss: 0.0161 - LR: 0.000099
+Epoch 68/1000 - Loss: 0.0156 - LR: 0.000099
+>>> New best model saved at epoch 68 with loss 0.0156
+Epoch 69/1000 - Loss: 0.0157 - LR: 0.000099
+Epoch 70/1000 - Loss: 0.0161 - LR: 0.000099
+Epoch 71/1000 - Loss: 0.0161 - LR: 0.000099
+Epoch 72/1000 - Loss: 0.0160 - LR: 0.000099
+Epoch 73/1000 - Loss: 0.0162 - LR: 0.000099
+Epoch 74/1000 - Loss: 0.0164 - LR: 0.000099
+Epoch 75/1000 - Loss: 0.0158 - LR: 0.000099
+Epoch 76/1000 - Loss: 0.0158 - LR: 0.000099
+Epoch 77/1000 - Loss: 0.0159 - LR: 0.000099
+Epoch 78/1000 - Loss: 0.0157 - LR: 0.000099
+Epoch 79/1000 - Loss: 0.0164 - LR: 0.000099
+Epoch 80/1000 - Loss: 0.0158 - LR: 0.000098
+Epoch 81/1000 - Loss: 0.0161 - LR: 0.000098
+Epoch 82/1000 - Loss: 0.0162 - LR: 0.000098
+Epoch 83/1000 - Loss: 0.0158 - LR: 0.000098
+Epoch 84/1000 - Loss: 0.0163 - LR: 0.000098
+Epoch 85/1000 - Loss: 0.0160 - LR: 0.000098
+Epoch 86/1000 - Loss: 0.0161 - LR: 0.000098
+Epoch 87/1000 - Loss: 0.0161 - LR: 0.000098
+Epoch 88/1000 - Loss: 0.0159 - LR: 0.000098
+Epoch 89/1000 - Loss: 0.0163 - LR: 0.000098
+Epoch 90/1000 - Loss: 0.0162 - LR: 0.000098
+Epoch 91/1000 - Loss: 0.0159 - LR: 0.000098
+Epoch 92/1000 - Loss: 0.0160 - LR: 0.000098
+Epoch 93/1000 - Loss: 0.0161 - LR: 0.000098
+Epoch 94/1000 - Loss: 0.0161 - LR: 0.000098
+Epoch 95/1000 - Loss: 0.0161 - LR: 0.000098
+Epoch 96/1000 - Loss: 0.0159 - LR: 0.000098
+Epoch 97/1000 - Loss: 0.0159 - LR: 0.000098
+Epoch 98/1000 - Loss: 0.0160 - LR: 0.000098
+Epoch 99/1000 - Loss: 0.0159 - LR: 0.000098
+Epoch 100/1000 - Loss: 0.0155 - LR: 0.000098
+>>> New best model saved at epoch 100 with loss 0.0155
+Epoch 101/1000 - Loss: 0.0158 - LR: 0.000098
+Epoch 102/1000 - Loss: 0.0160 - LR: 0.000098
+Epoch 103/1000 - Loss: 0.0159 - LR: 0.000097
+Epoch 104/1000 - Loss: 0.0161 - LR: 0.000097
+Epoch 105/1000 - Loss: 0.0160 - LR: 0.000097
+Epoch 106/1000 - Loss: 0.0158 - LR: 0.000097
+Epoch 107/1000 - Loss: 0.0159 - LR: 0.000097
+Epoch 108/1000 - Loss: 0.0160 - LR: 0.000097
+Epoch 109/1000 - Loss: 0.0162 - LR: 0.000097
+Epoch 110/1000 - Loss: 0.0159 - LR: 0.000097
+Epoch 111/1000 - Loss: 0.0160 - LR: 0.000097
+Epoch 112/1000 - Loss: 0.0156 - LR: 0.000097
+Epoch 113/1000 - Loss: 0.0158 - LR: 0.000097
+Epoch 114/1000 - Loss: 0.0160 - LR: 0.000097
+Epoch 115/1000 - Loss: 0.0161 - LR: 0.000097
+Epoch 116/1000 - Loss: 0.0158 - LR: 0.000097
+Epoch 117/1000 - Loss: 0.0155 - LR: 0.000097
+Epoch 118/1000 - Loss: 0.0157 - LR: 0.000097
+Epoch 119/1000 - Loss: 0.0160 - LR: 0.000097
+Epoch 120/1000 - Loss: 0.0157 - LR: 0.000097
+Epoch 121/1000 - Loss: 0.0159 - LR: 0.000097
+Epoch 122/1000 - Loss: 0.0156 - LR: 0.000096
+Epoch 123/1000 - Loss: 0.0158 - LR: 0.000096
+Epoch 124/1000 - Loss: 0.0157 - LR: 0.000096
+Epoch 125/1000 - Loss: 0.0158 - LR: 0.000096
+Epoch 126/1000 - Loss: 0.0156 - LR: 0.000096
+Epoch 127/1000 - Loss: 0.0156 - LR: 0.000096
+Epoch 128/1000 - Loss: 0.0157 - LR: 0.000096
+Epoch 129/1000 - Loss: 0.0157 - LR: 0.000096
+Epoch 130/1000 - Loss: 0.0160 - LR: 0.000096
+Epoch 131/1000 - Loss: 0.0161 - LR: 0.000096
+Epoch 132/1000 - Loss: 0.0158 - LR: 0.000096
+Epoch 133/1000 - Loss: 0.0157 - LR: 0.000096
+Epoch 134/1000 - Loss: 0.0157 - LR: 0.000096
+Epoch 135/1000 - Loss: 0.0158 - LR: 0.000096
+Epoch 136/1000 - Loss: 0.0154 - LR: 0.000096
+>>> New best model saved at epoch 136 with loss 0.0154
+Epoch 137/1000 - Loss: 0.0158 - LR: 0.000096
+Epoch 138/1000 - Loss: 0.0157 - LR: 0.000095
+Epoch 139/1000 - Loss: 0.0161 - LR: 0.000095
+Epoch 140/1000 - Loss: 0.0159 - LR: 0.000095
+Epoch 141/1000 - Loss: 0.0156 - LR: 0.000095
+Epoch 142/1000 - Loss: 0.0154 - LR: 0.000095
+Epoch 143/1000 - Loss: 0.0159 - LR: 0.000095
+Epoch 144/1000 - Loss: 0.0154 - LR: 0.000095
+Epoch 145/1000 - Loss: 0.0160 - LR: 0.000095
+Epoch 146/1000 - Loss: 0.0157 - LR: 0.000095
+Epoch 147/1000 - Loss: 0.0155 - LR: 0.000095
+Epoch 148/1000 - Loss: 0.0156 - LR: 0.000095
+Epoch 149/1000 - Loss: 0.0158 - LR: 0.000095
+Epoch 150/1000 - Loss: 0.0157 - LR: 0.000095
+Epoch 151/1000 - Loss: 0.0156 - LR: 0.000095
+Epoch 152/1000 - Loss: 0.0157 - LR: 0.000095
+Epoch 153/1000 - Loss: 0.0154 - LR: 0.000094
+Epoch 154/1000 - Loss: 0.0154 - LR: 0.000094
+Epoch 155/1000 - Loss: 0.0157 - LR: 0.000094
+Epoch 156/1000 - Loss: 0.0157 - LR: 0.000094
+Epoch 157/1000 - Loss: 0.0157 - LR: 0.000094
+Epoch 158/1000 - Loss: 0.0156 - LR: 0.000094
+Epoch 159/1000 - Loss: 0.0158 - LR: 0.000094
+Epoch 160/1000 - Loss: 0.0159 - LR: 0.000094
+Epoch 161/1000 - Loss: 0.0157 - LR: 0.000094
+Epoch 162/1000 - Loss: 0.0156 - LR: 0.000094
+Epoch 163/1000 - Loss: 0.0157 - LR: 0.000094
+Epoch 164/1000 - Loss: 0.0158 - LR: 0.000094
+Epoch 165/1000 - Loss: 0.0154 - LR: 0.000094
+Epoch 166/1000 - Loss: 0.0158 - LR: 0.000093
+Epoch 167/1000 - Loss: 0.0158 - LR: 0.000093
+Epoch 168/1000 - Loss: 0.0157 - LR: 0.000093
+Epoch 169/1000 - Loss: 0.0155 - LR: 0.000093
+Epoch 170/1000 - Loss: 0.0155 - LR: 0.000093
+Epoch 171/1000 - Loss: 0.0155 - LR: 0.000093
+Epoch 172/1000 - Loss: 0.0160 - LR: 0.000093
+Epoch 173/1000 - Loss: 0.0156 - LR: 0.000093
+Epoch 174/1000 - Loss: 0.0156 - LR: 0.000093
+Epoch 175/1000 - Loss: 0.0159 - LR: 0.000093
+Epoch 176/1000 - Loss: 0.0156 - LR: 0.000093
+Epoch 177/1000 - Loss: 0.0156 - LR: 0.000093
+Epoch 178/1000 - Loss: 0.0156 - LR: 0.000093
+Epoch 179/1000 - Loss: 0.0156 - LR: 0.000092
+Epoch 180/1000 - Loss: 0.0154 - LR: 0.000092
+>>> New best model saved at epoch 180 with loss 0.0154
+Epoch 181/1000 - Loss: 0.0159 - LR: 0.000092
+Epoch 182/1000 - Loss: 0.0160 - LR: 0.000092
+Epoch 183/1000 - Loss: 0.0159 - LR: 0.000092
+Epoch 184/1000 - Loss: 0.0157 - LR: 0.000092
+Epoch 185/1000 - Loss: 0.0156 - LR: 0.000092
+Epoch 186/1000 - Loss: 0.0155 - LR: 0.000092
+Epoch 187/1000 - Loss: 0.0155 - LR: 0.000092
+Epoch 188/1000 - Loss: 0.0157 - LR: 0.000092
+Epoch 189/1000 - Loss: 0.0154 - LR: 0.000092
+Epoch 190/1000 - Loss: 0.0155 - LR: 0.000092
+Epoch 191/1000 - Loss: 0.0156 - LR: 0.000091
+Epoch 192/1000 - Loss: 0.0155 - LR: 0.000091
+Epoch 193/1000 - Loss: 0.0153 - LR: 0.000091
+>>> New best model saved at epoch 193 with loss 0.0153
+Epoch 194/1000 - Loss: 0.0156 - LR: 0.000091
+Epoch 195/1000 - Loss: 0.0156 - LR: 0.000091
+Epoch 196/1000 - Loss: 0.0155 - LR: 0.000091
+Epoch 197/1000 - Loss: 0.0158 - LR: 0.000091
+Epoch 198/1000 - Loss: 0.0156 - LR: 0.000091
+Epoch 199/1000 - Loss: 0.0155 - LR: 0.000091
+Epoch 200/1000 - Loss: 0.0159 - LR: 0.000091
+Epoch 201/1000 - Loss: 0.0154 - LR: 0.000091
+Epoch 202/1000 - Loss: 0.0157 - LR: 0.000090
+Epoch 203/1000 - Loss: 0.0157 - LR: 0.000090
+Epoch 204/1000 - Loss: 0.0158 - LR: 0.000090
+Epoch 205/1000 - Loss: 0.0153 - LR: 0.000090
+Epoch 206/1000 - Loss: 0.0155 - LR: 0.000090
+Epoch 207/1000 - Loss: 0.0156 - LR: 0.000090
+Epoch 208/1000 - Loss: 0.0154 - LR: 0.000090
+Epoch 209/1000 - Loss: 0.0158 - LR: 0.000090
+Epoch 210/1000 - Loss: 0.0158 - LR: 0.000090
+Epoch 211/1000 - Loss: 0.0155 - LR: 0.000090
+Epoch 212/1000 - Loss: 0.0155 - LR: 0.000090
+Epoch 213/1000 - Loss: 0.0157 - LR: 0.000089
+Epoch 214/1000 - Loss: 0.0158 - LR: 0.000089
+Epoch 215/1000 - Loss: 0.0156 - LR: 0.000089
+Epoch 216/1000 - Loss: 0.0155 - LR: 0.000089
+Epoch 217/1000 - Loss: 0.0156 - LR: 0.000089
+Epoch 218/1000 - Loss: 0.0156 - LR: 0.000089
+Epoch 219/1000 - Loss: 0.0157 - LR: 0.000089
+Epoch 220/1000 - Loss: 0.0155 - LR: 0.000089
+Epoch 221/1000 - Loss: 0.0154 - LR: 0.000089
+Epoch 222/1000 - Loss: 0.0158 - LR: 0.000089
+Epoch 223/1000 - Loss: 0.0156 - LR: 0.000088
+Epoch 224/1000 - Loss: 0.0159 - LR: 0.000088
+Epoch 225/1000 - Loss: 0.0154 - LR: 0.000088
+Epoch 226/1000 - Loss: 0.0153 - LR: 0.000088
+Epoch 227/1000 - Loss: 0.0155 - LR: 0.000088
+Epoch 228/1000 - Loss: 0.0154 - LR: 0.000088
+Epoch 229/1000 - Loss: 0.0153 - LR: 0.000088
+Epoch 230/1000 - Loss: 0.0157 - LR: 0.000088
+Epoch 231/1000 - Loss: 0.0154 - LR: 0.000088
+Epoch 232/1000 - Loss: 0.0151 - LR: 0.000088
+>>> New best model saved at epoch 232 with loss 0.0151
+Epoch 233/1000 - Loss: 0.0153 - LR: 0.000087
+Epoch 234/1000 - Loss: 0.0154 - LR: 0.000087
+Epoch 235/1000 - Loss: 0.0157 - LR: 0.000087
+Epoch 236/1000 - Loss: 0.0153 - LR: 0.000087
+Epoch 237/1000 - Loss: 0.0154 - LR: 0.000087
+Epoch 238/1000 - Loss: 0.0154 - LR: 0.000087
+Epoch 239/1000 - Loss: 0.0156 - LR: 0.000087
+Epoch 240/1000 - Loss: 0.0155 - LR: 0.000087
+Epoch 241/1000 - Loss: 0.0153 - LR: 0.000087
+Epoch 242/1000 - Loss: 0.0154 - LR: 0.000086
+Epoch 243/1000 - Loss: 0.0157 - LR: 0.000086
+Epoch 244/1000 - Loss: 0.0156 - LR: 0.000086
+Epoch 245/1000 - Loss: 0.0152 - LR: 0.000086
+Epoch 246/1000 - Loss: 0.0156 - LR: 0.000086
+Epoch 247/1000 - Loss: 0.0154 - LR: 0.000086
+Epoch 248/1000 - Loss: 0.0152 - LR: 0.000086
+Epoch 249/1000 - Loss: 0.0155 - LR: 0.000086
+Epoch 250/1000 - Loss: 0.0155 - LR: 0.000086
+Epoch 251/1000 - Loss: 0.0156 - LR: 0.000086
+Epoch 252/1000 - Loss: 0.0153 - LR: 0.000085
+Epoch 253/1000 - Loss: 0.0151 - LR: 0.000085
+>>> New best model saved at epoch 253 with loss 0.0151
+Epoch 254/1000 - Loss: 0.0156 - LR: 0.000085
+Epoch 255/1000 - Loss: 0.0155 - LR: 0.000085
+Epoch 256/1000 - Loss: 0.0153 - LR: 0.000085
+Epoch 257/1000 - Loss: 0.0156 - LR: 0.000085
+Epoch 258/1000 - Loss: 0.0156 - LR: 0.000085
+Epoch 259/1000 - Loss: 0.0153 - LR: 0.000085
+Epoch 260/1000 - Loss: 0.0155 - LR: 0.000084
+Epoch 261/1000 - Loss: 0.0153 - LR: 0.000084
+Epoch 262/1000 - Loss: 0.0151 - LR: 0.000084
+Epoch 263/1000 - Loss: 0.0154 - LR: 0.000084
+Epoch 264/1000 - Loss: 0.0154 - LR: 0.000084
+Epoch 265/1000 - Loss: 0.0154 - LR: 0.000084
+Epoch 266/1000 - Loss: 0.0154 - LR: 0.000084
+Epoch 267/1000 - Loss: 0.0155 - LR: 0.000084
+Epoch 268/1000 - Loss: 0.0155 - LR: 0.000084
+Epoch 269/1000 - Loss: 0.0156 - LR: 0.000083
+Epoch 270/1000 - Loss: 0.0156 - LR: 0.000083
+Epoch 271/1000 - Loss: 0.0158 - LR: 0.000083
+Epoch 272/1000 - Loss: 0.0154 - LR: 0.000083
+Epoch 273/1000 - Loss: 0.0156 - LR: 0.000083
+Epoch 274/1000 - Loss: 0.0152 - LR: 0.000083
+Epoch 275/1000 - Loss: 0.0154 - LR: 0.000083
+Epoch 276/1000 - Loss: 0.0150 - LR: 0.000083
+>>> New best model saved at epoch 276 with loss 0.0150
+Epoch 277/1000 - Loss: 0.0153 - LR: 0.000083
+Epoch 278/1000 - Loss: 0.0157 - LR: 0.000082
+Epoch 279/1000 - Loss: 0.0155 - LR: 0.000082
+Epoch 280/1000 - Loss: 0.0152 - LR: 0.000082
+Epoch 281/1000 - Loss: 0.0157 - LR: 0.000082
+Epoch 282/1000 - Loss: 0.0153 - LR: 0.000082
+Epoch 283/1000 - Loss: 0.0156 - LR: 0.000082

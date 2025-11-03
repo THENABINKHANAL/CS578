@@ -1,0 +1,8 @@
+Training started at 2025-11-02 21:12:40
+Device: cuda
+Epochs: 1000
+Batch size: 64
+Initial LR: 0.0001
+==================================================
+
+Epoch 1/1000 - Loss: 0.0522 - LR: 0.000100

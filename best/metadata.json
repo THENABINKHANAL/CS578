@@ -1,0 +1,14 @@
+{
+    "epoch": 276,
+    "loss": 0.01498486322280534,
+    "learning_rate": 8.264767839234403e-05,
+    "checkpoint_path": "./best/best_model_epoch_276_loss_0.0150.pth",
+    "log_file": "./logs/training_log_20251102_220104.txt",
+    "best_log_copy": "./best/training_log_until_epoch_276.txt",
+    "timestamp": "2025-11-03 00:36:20",
+    "device": "cuda",
+    "batch_size": 64,
+    "total_epochs": 1000,
+    "num_classes": 10,
+    "label_dropout_prob": 0.2
+}
