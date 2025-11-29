@@ -1,0 +1,5 @@
+matplotlib
+clean-fid
+numpy
+torch
+torchvision

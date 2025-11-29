@@ -6,27 +6,42 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 import torch
 
-def create_image_grid(images, nrow=8, normalize=True, value_range=(-1, 1), 
-    grid = make_grid(images, nrow=nrow, normalize=normalize, 
-                     value_range=value_range, padding=padding, pad_value=pad_value)
-    
-    grid_np = grid.cpu().numpy().transpose(1, 2, 0)
-    
-    grid_np = np.clip(grid_np, 0, 1)
-    
+def create_image_grid(
+    images,
+    nrow: int = 8,
+    normalize: bool = True,
+    value_range = (-1, 1),
+    padding: int = 2,
+    pad_value: float = 0.0,
+    show: bool = False,
+    save_path: str | None = None,
+):
+    grid = make_grid(
+        images,
+        nrow=nrow,
+        normalize=normalize,
+        value_range=value_range,
+        padding=padding,
+        pad_value=pad_value,
+    )
+
+    grid_np = grid.detach().cpu().numpy().transpose(1, 2, 0)
+
+    grid_np = np.clip(grid_np, 0.0, 1.0)
+
     grid_pil = Image.fromarray((grid_np * 255).astype(np.uint8))
-    
-    if save_path:
+
+    if save_path is not None:
         grid_pil.save(save_path)
         print(f"Saved image grid to {save_path}")
-    
+
     if show:
         plt.figure(figsize=(12, 12))
         plt.imshow(grid_np)
-        plt.axis('off')
+        plt.axis("off")
         plt.tight_layout()
         plt.show()
-    
+
     return grid_pil
 
 

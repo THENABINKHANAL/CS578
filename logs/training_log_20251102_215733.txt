@@ -1,9 +1,0 @@
-Training started at 2025-11-02 21:57:33
-Device: cuda
-Epochs: 1000
-Batch size: 64
-Initial LR: 0.0001
-Num classes: 10
-Label dropout prob: 0.2
-==================================================
-
